@@ -1,0 +1,25 @@
+{
+  "name": "snapchat-archive",
+  "version": "0.1.0",
+  "description": "Local-first Snapchat export/archive tooling for personal data portability.",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "setup": "node scripts/setup.js",
+    "inspect:export": "node scripts/parse-export/inspect-export.js",
+    "parse:export": "node scripts/parse-export/parse-export.js",
+    "organize": "node scripts/organization/organize-dry-run.js",
+    "dry-run": "node scripts/organization/organize-dry-run.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "csv-writer": "^1.6.0",
+    "dayjs": "^1.11.13",
+    "dotenv": "^16.4.7",
+    "ffmpeg-static": "^5.2.0",
+    "fs-extra": "^11.2.0",
+    "playwright": "^1.49.1",
+    "sharp": "^0.33.5"
+  },
+  "devDependencies": {}
+}

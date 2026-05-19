@@ -1,0 +1,54 @@
+node_modules/
+.env
+
+# Private Snapchat export data and derived local artifacts.
+data/raw-export/*
+data/processed/*
+data/metadata/*
+downloads/*
+logs/*
+output/*
+
+# Keep project folder structure.
+!data/raw-export/.gitkeep
+!data/processed/.gitkeep
+!data/metadata/.gitkeep
+!downloads/
+!downloads/.gitkeep
+!downloads/images/
+downloads/images/*
+!downloads/images/.gitkeep
+!downloads/videos/
+downloads/videos/*
+!downloads/videos/.gitkeep
+!downloads/grouped-by-year/
+downloads/grouped-by-year/*
+!downloads/grouped-by-year/.gitkeep
+!logs/.gitkeep
+!output/
+!output/.gitkeep
+!output/timeline/
+output/timeline/*
+!output/timeline/.gitkeep
+!output/csv/
+output/csv/*
+!output/csv/.gitkeep
+
+# Browser automation profiles must stay local-only.
+browser-profiles/
+profiles/
+playwright-profiles/
+user-data-dir/
+.auth/
+
+# Never commit cookies, sessions, tokens, or private account data.
+*cookie*
+*cookies*
+*session*
+*sessions*
+*token*
+*tokens*
+*.har
+storage-state*.json
+auth-state*.json
+playwright/.auth/
